@@ -1,0 +1,128 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Games > renders the component 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class="row"
+    >
+      <div
+        class="col"
+      >
+        <h3>
+          Create Game
+        </h3>
+        <form>
+          <div
+            class="row"
+          >
+            <label
+              for="name"
+            >
+              Name
+            </label>
+            <input
+              id="name"
+              name="name"
+            />
+          </div>
+          <div
+            class="row"
+          >
+            <label
+              for="date"
+            >
+              Date
+            </label>
+            <input
+              data-testid="date"
+              id="date"
+              name="date"
+              placeholder="date"
+              type="date"
+            />
+          </div>
+          <div
+            class="row"
+          >
+            <label
+              for="image"
+            >
+              Image (URL)
+            </label>
+            <input
+              id="image"
+              name="image"
+            />
+          </div>
+          <div
+            class="row"
+          >
+            <label
+              for="home"
+            >
+              Home team
+            </label>
+            <input
+              id="home"
+              name="team.home"
+            />
+          </div>
+          <div
+            class="row"
+          >
+            <label
+              for="visitor"
+            >
+              Visitor team
+            </label>
+            <input
+              id="visitor"
+              name="team.visitor"
+            />
+          </div>
+          <div
+            class="row"
+          >
+            <input
+              class="submit"
+              data-testid="submitButton"
+              type="submit"
+            />
+          </div>
+        </form>
+      </div>
+      <div
+        class="col"
+      >
+        <table
+          class="table table-hover"
+        >
+          <thead>
+            <tr>
+              <th>
+                date
+              </th>
+              <th>
+                name
+              </th>
+              <th>
+                image
+              </th>
+              <th>
+                team.visitor
+              </th>
+              <th>
+                team.home
+              </th>
+            </tr>
+          </thead>
+          <tbody />
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+`;

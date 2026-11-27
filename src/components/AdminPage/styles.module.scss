@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.row {
+  width: 100%;
+}
+
+.count {
+  display: inline-block;
+  min-width: 22px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background-color: #e0e0e0;
+  color: #2e7d32;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
